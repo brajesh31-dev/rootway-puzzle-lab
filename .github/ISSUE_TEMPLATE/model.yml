@@ -1,0 +1,14 @@
+name: Symbolic root graph discrepancy
+description: Report a finite port or reach calculation issue
+body:
+  - type: textarea
+    attributes:
+      label: Level and port arrangement
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Independent expected receipt and actual result
+      description: Use the bundled fictional puzzle only.
+    validations:
+      required: true
