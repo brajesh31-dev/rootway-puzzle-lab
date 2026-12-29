@@ -81,6 +81,14 @@ The official [Global Game Jam history](https://globalgamejam.org/history) lists 
 
 The woodcut-style root plate SVG is original. The small root drawings are generated from the actual model ports through native SVG, and the hardwood-like texture is original CSS. No music or audio is generated or played. This is a symbolic fictional game, not a real-world physical network, root biology model or operational system.
 
+## Verified hosted preview
+
+The initial exact 28-path source snapshot ([b58875d9e7aa5cc0319a7cdfad4e44691c4a3255](https://github.com/brajesh31-dev/rootway-puzzle-lab/commit/b58875d9e7aa5cc0319a7cdfad4e44691c4a3255)) passed [Pages verification and deployment](https://github.com/brajesh31-dev/rootway-puzzle-lab/actions/runs/52413813989) and [CodeQL](https://github.com/brajesh31-dev/rootway-puzzle-lab/actions/runs/52413814034). [Play the hosted preview](https://brajesh31-dev.github.io/rootway-puzzle-lab/).
+
+Independent live browser testing opened Grove Crossing with 7/13 reached, 8 joins, 8 open ends and 0 turns. The known clockwise sequence (one-based coordinates) Row 1 Column 2 three times, Row 1 Column 3, Row 2 Column 3 three times, Row 3 Column 3, Row 3 Column 4 twice, and Row 4 Column 4 completed the board in 11 turns. The final receipt was 13/13 reached, 12 joins and zero open ends. All twelve movable buttons became disabled and focus moved to Undo. Undo restored 12/13 reached, 11 joins, 2 open ends and 10 turns. Reset restored the initial 7/13, 8, 8 and 0 receipt. Tangle Ring then loaded with 3/13 reached, 3 joins, 22 open ends and 0 turns. This is an observed constructed solution, not a proof of minimum turns or unique solution.
+
+The four independently inspected security alert lists had zero open alerts at that check. This evidence is a software snapshot, not a guarantee of future operation. The separate broad direct public exact-byte audit and deployed custom-404 audit were deferred due to the environment access boundary; the local exact-byte and hosted browser fixture evidence remain distinct.
+
 ## Project guides
 
 - [Port model, graph and authored solution witnesses](docs/MODEL.md)
