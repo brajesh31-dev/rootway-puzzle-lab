@@ -11,3 +11,26 @@ The eight journeys use widths 1280, 768, 390 and 320 CSS pixels with both standa
 Content-version identifiers use the first twelve hex digits of SHA-256 on the local source files: recompute leaf model and catalogue references in app.mjs, then app hash in index.html. CSS and original artwork hashes must remain consistent with their references in main HTML and the custom 404. This supports freshness, not authentication. Verify all JS with node --check. Local exact-byte HTTP checking is limited to the local fixture; broad public deployed byte/custom404 checks remain deferred under the existing environment access boundary. A prepared hosted fixture is not an actual browser run until the hosted workflow succeeds.
 
 The pinned Pages workflow runs model and browser verification before uploading only site. It uses an existing hosted Chrome binary, a test-only package installed without lifecycle scripts, and a separate deploy job with necessary Pages and identity-token permissions. The independent CodeQL workflow scans source and Actions with full SHA action pins. No package, release, external account, sound or distribution license operation is configured.
+
+
+## Initial hosted and independent visible evidence
+
+The first complete snapshot was b58875d9e7aa5cc0319a7cdfad4e44691c4a3255 with all 28 source files independently verified against exact Git blob IDs. [Pages run 52413813989](https://github.com/brajesh31-dev/rootway-puzzle-lab/actions/runs/52413813989) passed its native model and actual browser verification gates plus deployment. [CodeQL run 52413814034](https://github.com/brajesh31-dev/rootway-puzzle-lab/actions/runs/52413814034) passed. The four independently inspected alert lists reported zero open alerts at that point. Main was the only branch, open issues and pull requests were zero, and the repository website/About, sixteen topics, Discussions and branch cleanup were verified.
+
+An independent browser check of the visible public game completed the constructed Grove Crossing sequence Row 1 Column 2 ×3, Row 1 Column 3, Row 2 Column 3 ×3, Row 3 Column 3, Row 3 Column 4 ×2, Row 4 Column 4. Each intermediate observation below is reached nodes, reciprocal joins, open ends and current-path turns.
+
+| Action | Reached | Joins | Open | Turns |
+| --- | ---: | ---: | ---: | ---: |
+| Grove default | 7/13 | 8 | 8 | 0 |
+| First R1C2 | 3/13 | 7 | 10 | 1 |
+| Second R1C2 | 2/13 | 7 | 10 | 2 |
+| Third R1C2 | 7/13 | 8 | 8 | 3 |
+| Penultimate | 12/13 | 11 | 2 | 10 |
+| Final R4C4 | 13/13 | 12 | 0 | 11 |
+| Undo | 12/13 | 11 | 2 | 10 |
+| Reset | 7/13 | 8 | 8 | 0 |
+| Select Tangle Ring | 3/13 | 3 | 22 | 0 |
+
+At winning Grove the twelve actual native movable buttons became disabled and Undo received focus. These observed software interactions are distinct from the model's independent graph oracle and the hosted fixture's complete three-board play-throughs. The eleven-turn witness establishes an actual solution, not a proved minimum or unique solution. No external system or player record was involved.
+
+The local HTTP exact-byte audit covered ten static file paths, local root alias and custom 404, and five unique content-version references. The hosted fixture has its own actual HTTP malformed-catalogue/Retry/404 checks. The separate broad direct public HTTP byte and deployed custom-404 audit remains explicitly deferred due to the environment access boundary. No success for that deferred inspection is asserted. This evidence-only follow-up does not alter runtime, artwork, tests or workflows and its new hosted results must be separately observed. No rights grant, package or release is implied.
