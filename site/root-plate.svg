@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="270" viewBox="0 0 420 270">
+<defs><pattern id="paper" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 1H3M3 5H7" stroke="#243c4b" stroke-opacity=".15"/></pattern></defs>
+<rect x="9" y="9" width="402" height="252" rx="3" fill="#ded0a9" stroke="#243c4b" stroke-width="2"/><rect x="19" y="19" width="382" height="232" fill="url(#paper)" stroke="#243c4b" stroke-width=".5"/>
+<g fill="none" stroke="#233c51" stroke-linecap="round"><path d="M212 61C195 82 209 103 207 126S177 141 166 174 151 202 121 223M207 126C230 148 258 145 269 176S303 192 322 224M166 174C151 164 132 164 119 182S87 202 59 202M269 176C288 166 303 171 322 187S355 195 371 190M207 126C194 149 214 165 211 190S209 216 190 239" stroke-width="8"/><path d="M212 61Q195 45 184 54Q192 72 212 61Q226 40 243 48Q234 65 212 61Z" fill="#233c51" stroke-width="2"/></g>
+<g fill="#c47d4a" stroke="#233c51"><circle cx="121" cy="223" r="4"/><circle cx="322" cy="224" r="4"/><circle cx="59" cy="202" r="4"/><circle cx="371" cy="190" r="4"/><circle cx="190" cy="239" r="4"/></g>
+<g stroke="#233c51" fill="none" stroke-width="1.5"><path d="M39 97H160M258 97H379M40 107H132M294 107H380"/><circle cx="82" cy="140" r="11"/><path d="M74 132l16 16M90 132l-16 16"/></g>
+<text x="33" y="36" fill="#233c51" font-family="monospace" font-size="10">ROOTWAY / FIG. 01</text><text x="285" y="36" fill="#233c51" font-family="monospace" font-size="10">SYMBOLIC ROOTS</text>
+</svg>
