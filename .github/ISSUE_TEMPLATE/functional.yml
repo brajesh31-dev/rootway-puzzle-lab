@@ -1,0 +1,16 @@
+name: Puzzle interaction
+description: Report a reproducible local gameplay issue
+body:
+  - type: textarea
+    attributes:
+      label: Level, tile coordinate and steps
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Observed and expected behavior
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Browser and viewport
